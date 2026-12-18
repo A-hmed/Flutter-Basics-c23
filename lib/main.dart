@@ -41,3 +41,4 @@ class MyApp extends StatelessWidget {
 // branch: Create new version from the current code
 // switch: Switches between branches
 // merge: Merges two branches
+// Conflicts: 2 branches editing same copy of code then tries to merge
