@@ -4,7 +4,13 @@ class XoButton extends StatelessWidget {
   final String symbol;
   final Function onClick;
   final int index;
-  const XoButton({super.key, required this.symbol, required this.onClick, required this.index});
+
+  const XoButton({
+    super.key,
+    required this.symbol,
+    required this.onClick,
+    required this.index,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -13,12 +19,15 @@ class XoButton extends StatelessWidget {
         onTap: () {
           onClick(index);
         },
-        child: Text(
-          "$symbol",
-          textAlign: TextAlign.center,
-          style: TextStyle(
-            color: symbol == "x" ? Colors.red : Colors.green,
-            fontSize: 70,
+        child: Container(
+          margin: EdgeInsets.all(10),
+          child: Text(
+            "$symbol",
+            textAlign: TextAlign.center,
+            style: TextStyle(
+              color: symbol == "x" ? Colors.blue : Colors.orange,
+              fontSize: 70,
+            ),
           ),
         ),
       ),
