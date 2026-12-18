@@ -32,7 +32,7 @@ class CalculatorButton extends StatelessWidget {
         },
         child: Container(
           width: double.infinity,
-          margin: EdgeInsets.symmetric(vertical: 11, horizontal: 10),
+          margin: EdgeInsets.symmetric(vertical: 11, horizontal: 16),
           decoration: BoxDecoration(
             color: buttonBackColor,
             borderRadius: BorderRadius.circular(16)
