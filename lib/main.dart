@@ -35,3 +35,9 @@ class MyApp extends StatelessWidget {
     );
   }
 }
+//
+// init: Create new empty repository
+// commit: save changes with commit message
+// branch: Create new version from the current code
+// switch: Switches between branches
+// merge: Merges two branches
