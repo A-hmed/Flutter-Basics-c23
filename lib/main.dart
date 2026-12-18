@@ -13,11 +13,7 @@ var white16Bold = TextStyle(
 );
 
 var blue = Color(0xff024383);
-
 void main() {
-  var x = ["ahmed", "mohamed", "ibrahim"];
-  var map = {"asdasd": "ahmed", 20: "mohamed", 50: "ibrahim"};
-
   runApp(MyApp());
 }
 
