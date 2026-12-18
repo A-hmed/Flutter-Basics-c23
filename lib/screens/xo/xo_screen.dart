@@ -21,7 +21,6 @@ class _XoScreenState extends State<XoScreen> {
 
   @override
   void initState() {
-    // TODO: implement initState
     super.initState();
     timer = Timer.periodic(Duration(seconds: 1), (_) {
       setState(() {});
@@ -90,7 +89,7 @@ class _XoScreenState extends State<XoScreen> {
             Container(
               decoration: BoxDecoration(
                 color: AppColors.white,
-                borderRadius: BorderRadius.circular(44),
+                borderRadius: BorderRadius.circular(50),
               ),
               child: Column(
                 children: [

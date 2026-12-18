@@ -57,6 +57,8 @@ class HomeScreen extends StatelessWidget {
     HotelDM(name: "Sharm", imagePath: "assets/hotel1.png"),
   ];
 
+  static const routeName = "Home";
+
   @override
   Widget build(BuildContext context) {
     return SafeArea(

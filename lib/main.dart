@@ -13,6 +13,7 @@ var white16Bold = TextStyle(
 );
 
 var blue = Color(0xff024383);
+
 void main() {
   runApp(MyApp());
 }
@@ -25,9 +26,9 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       initialRoute: XoPickerScreen.routeName,
       routes: {
-        "login": (_) => LoginScreen(),
-        "register": (_) => RegisterScreen(),
-        "home": (_) => HomeScreen(),
+        LoginScreen.routeName: (_) => LoginScreen(),
+        RegisterScreen.routeName: (_) => RegisterScreen(),
+        HomeScreen.routeName: (_) => HomeScreen(),
         CalculatorScreen.routeName: (_) => CalculatorScreen(),
         XoScreen.routeName: (_) => XoScreen(),
         XoPickerScreen.routeName: (_) => XoPickerScreen(),

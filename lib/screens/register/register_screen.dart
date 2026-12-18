@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 class RegisterScreen extends StatelessWidget {
+  static const routeName = "Register";
   const RegisterScreen({super.key});
 
   @override
